@@ -19,11 +19,6 @@ func GetDay() days.Day {
 	}
 }
 
-const (
-	STATE_MULT = iota
-	STATE_ADD
-)
-
 func parseInput(inputChars []byte) (nums []int64, operators []byte) {
 	nums = make([]int64, 0)
 	operators = make([]byte, 0)
